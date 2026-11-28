@@ -2,7 +2,7 @@
     "id": "disco",
     "name": "Disco.Balls",
     "author": "SirHartley",
-    "version": "1.1.c",
+    "version": "1.1.d",
     "description": "Adds some more orbital fusion lamp colour options and a disco mode",
     "gameVersion": "0.98.5a-RC6",
     "jars":["jars/MoreLampColourOptions.jar"],
